@@ -16,6 +16,7 @@ A six-channel ESP32 relay controller for the INCQ ecosystem. Intended to augment
 - Remote Meshtastic and MeshCore access through the INCQ mesh gateway.
 - Device status and help, optional temperature/environmental inputs, and potential thermostat equipment integration.
 - Local operation, defined power-up/failure behavior and protection against duplicate commands.
+- Optional sensor/fault events for common notification routing (email first).
 
 ## Dependencies and documentation
 
